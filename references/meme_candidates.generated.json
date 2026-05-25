@@ -1,0 +1,69 @@
+{
+  "version": "1.0",
+  "updated": "2026-05-25 21:04:02",
+  "usage": "自动生成的候选热点，只作为灵感，需要人工或模型二次审核后再进入正式梗库。",
+  "candidates": [
+    {
+      "name": "语音评论回归",
+      "domains": [
+        "creator"
+      ],
+      "source": {
+        "platform": "douyin",
+        "url": "",
+        "captured_at": "2026-05-25 21:04:02",
+        "rank": 1,
+        "heat": ""
+      },
+      "reply_angles": [
+        "只作为热点背景，不直接套入回复"
+      ],
+      "risk_level": "low",
+      "risk_notes": "",
+      "sample_rewrites": [],
+      "status": "needs_human_review"
+    },
+    {
+      "name": "AI侵权视频治理",
+      "domains": [
+        "ai"
+      ],
+      "source": {
+        "platform": "douyin",
+        "url": "",
+        "captured_at": "2026-05-25 21:04:02",
+        "rank": 2,
+        "heat": ""
+      },
+      "reply_angles": [
+        "承认AI生成局限再转梗",
+        "把模型bug转成角色加戏"
+      ],
+      "risk_level": "medium",
+      "risk_notes": "contains medium-risk keyword: 侵权",
+      "sample_rewrites": [],
+      "status": "needs_human_review"
+    },
+    {
+      "name": "奶龙大笑",
+      "domains": [
+        "meme"
+      ],
+      "source": {
+        "platform": "manual",
+        "url": "",
+        "captured_at": "2026-05-25 21:04:02",
+        "rank": 4,
+        "heat": ""
+      },
+      "reply_angles": [
+        "给画面/表情配标题",
+        "用短反转接住抽象感"
+      ],
+      "risk_level": "low",
+      "risk_notes": "",
+      "sample_rewrites": [],
+      "status": "needs_human_review"
+    }
+  ]
+}

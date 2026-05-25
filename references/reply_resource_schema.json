@@ -1,0 +1,65 @@
+{
+  "version": "1.0",
+  "updated": "2026-05-25",
+  "purpose": "抖音评论回复资源库的数据结构。用于存储热点信号、领域语境、回复策略、翻车风险和实战效果。",
+  "entities": {
+    "trend_signal": {
+      "fields": {
+        "id": "唯一ID，建议 platform-yyyyMMdd-rank",
+        "platform": "weibo|douyin|bili|zhihu|baidu|toutiao|manual",
+        "title": "热点标题或梗名",
+        "url": "来源链接",
+        "captured_at": "采集时间，ISO或本地时间",
+        "rank": "榜单排名，可为空",
+        "heat": "热度值，可为空",
+        "domains": ["game", "anime", "meme", "movie", "ai", "aigc", "social", "creator"],
+        "meme_type": "谐音梗|抽象梗|角色梗|事件梗|功能梗|争议梗|夸张梗|反转梗",
+        "usable_reply_angles": ["可转化成回复的角度"],
+        "risk_level": "low|medium|high",
+        "risk_notes": "政治、灾难、辱骂、侵权、低俗、地域等风险说明"
+      }
+    },
+    "video_context": {
+      "fields": {
+        "video_title": "视频标题",
+        "video_topics": ["豆包", "咕咕嘎嘎", "AIGC"],
+        "characters": ["角色/主体"],
+        "plot_summary": "用1-2句概括视频发生了什么",
+        "comment_focus": ["评论区正在聊什么"],
+        "domain_tags": ["game", "anime", "aigc"],
+        "reply_tone": "宠粉|段子手|专业解释|角色扮演|高冷短句",
+        "forbidden_angles": ["不能回复的方向"]
+      }
+    },
+    "reply_pattern": {
+      "fields": {
+        "id": "模式ID",
+        "domains": ["适用领域"],
+        "trigger": "评论触发条件",
+        "structure": "回复结构",
+        "examples": ["示例，不要整段照搬"],
+        "avoid": ["禁用情况"],
+        "max_chars": 50
+      }
+    },
+    "reply_result": {
+      "fields": {
+        "video_id": "作品标识",
+        "comment_user": "评论用户",
+        "comment_text": "原评论",
+        "reply_text": "实际回复",
+        "domain_tags": ["领域标签"],
+        "strategy_id": "采用的模式",
+        "posted_at": "发布时间",
+        "outcome": "unknown|liked|replied|negative|deleted",
+        "notes": "复盘备注"
+      }
+    }
+  },
+  "storage_layout": {
+    "trend_snapshots": "references/trend_snapshots/*.json",
+    "domain_playbooks": "references/domain_reply_playbooks.json",
+    "learning_memory": "references/reply_learning_memory.json",
+    "meme_candidates": "references/meme_candidates.json"
+  }
+}

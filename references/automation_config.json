@@ -1,0 +1,34 @@
+{
+  "daily_learning_automation": {
+    "id": "automation-1779683274124",
+    "schedule": "FREQ=DAILY;INTERVAL=1;BYHOUR=8;BYMINUTE=0",
+    "budget": "500000 tokens/day",
+    "pipeline": [
+      "Phase1: 运行 scripts/update_trend_resources.py --top 30，抓取微博/抖音/B站/知乎/百度/头条热榜 -> references/trend_snapshots/",
+      "Phase2: 读取 references/meme_candidates.generated.json，按游戏/二次元/梗图/梗笑话/电影/AI/AIGC分类候选素材",
+      "Phase3: 人工或模型二次审核候选素材，低风险且贴合账号调性的合并到 references/meme_candidates.json",
+      "Phase4: 复盘 reply_log.json 和 references/reply_learning_memory.json，提取成功/失败回复模式",
+      "Phase5: 更新 references/domain_reply_playbooks.json 中的领域规则和禁用情况",
+      "Phase6: 生成学习日报：新增热点、可用梗、禁用风险、建议测试回复方向"
+    ],
+    "outputs": [
+      "references/trend_snapshots/*.json",
+      "references/meme_candidates.generated.json",
+      "references/reply_learning_memory.json",
+      "daily_learning_report.md"
+    ],
+    "guardrails": [
+      "热点不等于可回复内容，必须二次审核",
+      "政治/灾难/违法/色情/歧视/暴力/站外导流不进入回复库",
+      "同一个梗连续使用不超过3次",
+      "生成回复必须先建立 video_context"
+    ]
+  },
+  "reply_automation": {
+    "id": "automation-1779677497671",
+    "schedule": "FREQ=DAILY;INTERVAL=1;BYHOUR=10;BYMINUTE=0",
+    "name": "抖音每日回复(行内绿色框发送)",
+    "limit": "25条/天",
+    "interval": "30-50秒"
+  }
+}

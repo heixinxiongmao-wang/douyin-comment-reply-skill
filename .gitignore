@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+playwright_profile/
+comments.json
+replies.json
+reply_log.json
+daily_learning_report.md
+references/trend_snapshots/*.json
+!references/trend_snapshots/.gitkeep
+*.png
+*.log

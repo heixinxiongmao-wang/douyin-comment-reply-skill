@@ -1,0 +1,3 @@
+display_name: 抖音评论回复
+short_description: 提取、生成、审核并发布抖音创作者中心评论回复。
+default_prompt: 帮我读取抖音评论，理解视频内容和评论语境，生成安全、自然、贴合账号风格的候选回复，并先 dry-run 校验再发布。

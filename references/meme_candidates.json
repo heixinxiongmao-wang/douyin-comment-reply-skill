@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "updated": "2026-05-25",
+  "usage": "候选梗库。生成回复时先匹配视频语境和评论语义，再挑选低风险、不过期的梗做轻量改写。",
+  "candidates": [
+    {
+      "name": "语音评论回归",
+      "domains": ["social", "douyin", "creator"],
+      "source_hint": "2026年2月抖音语音评论功能重新开放，引发用户对效率和情绪表达的讨论。",
+      "reply_angles": ["懒得听但情绪更足", "评论区开始有声审判", "文字党和语音党互相拉扯"],
+      "risk_level": "low",
+      "sample_rewrites": ["这要是语音评论，豆包得当场破音😂", "文字都这么吵，语音区不得开庭"]
+    },
+    {
+      "name": "奶龙大笑",
+      "domains": ["meme", "anime", "aigc"],
+      "source_hint": "2025末至2026初流行的AI二创/抽象表情包梗。",
+      "reply_angles": ["魔性笑声", "AI二创抽象化", "表情包式反应"],
+      "risk_level": "medium",
+      "risk_notes": "只在抽象/表情包语境使用，不强塞。",
+      "sample_rewrites": ["这段已经有奶龙大笑那味了", "抽象值拉满，笑声快自动播放了😂"]
+    },
+    {
+      "name": "我的刀盾",
+      "domains": ["meme", "game", "image"],
+      "source_hint": "2026年短视频/猫meme常见空耳梗，偏无厘头。",
+      "reply_angles": ["迷惑行为", "猫meme式震惊", "无厘头反应"],
+      "risk_level": "low",
+      "sample_rewrites": ["这操作属于我的刀盾级别迷惑😂", "豆包这一下，猫meme都得暂停"]
+    },
+    {
+      "name": "雪山救狐狸",
+      "domains": ["aigc", "movie", "meme"],
+      "source_hint": "2026年初AI生成短片爆红，核心是民间故事反转和荒诞视觉。",
+      "reply_angles": ["传统故事反转", "AI短片荒诞感", "产品/角色意外复仇"],
+      "risk_level": "low",
+      "sample_rewrites": ["这反转有点雪山救狐狸那味了", "前半集像报恩，后半集直接立案😂"]
+    },
+    {
+      "name": "2元醒目留言",
+      "domains": ["bili", "creator", "meme"],
+      "source_hint": "2026年B站直播区2元醒目留言功能引发讨论。",
+      "reply_angles": ["低成本高存在感", "一句话刷屏", "主播念到冒烟"],
+      "risk_level": "low",
+      "sample_rewrites": ["这句值2元醒目留言，存在感太强了", "评论区这波醒目程度拉满😂"]
+    },
+    {
+      "name": "AI侵权治理",
+      "domains": ["ai", "aigc", "creator"],
+      "source_hint": "2026年抖音加强AI侵权视频治理，AI内容需注意授权和标注。",
+      "reply_angles": ["AI创作边界", "别碰侵权线", "创意比蹭脸更重要"],
+      "risk_level": "medium",
+      "sample_rewrites": ["AI能整活，但别让豆包背侵权锅", "创意可以飞，授权这根线得拴住"]
+    }
+  ]
+}
